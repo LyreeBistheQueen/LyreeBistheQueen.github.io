@@ -26,6 +26,7 @@ var circles = [];
 
         // TODO 2 : Create a function that draws a circle 
       function drawCircle (){
+         draw.randomCircleInArea(physikz.addRandomVelocity);
         var circle =
         draw.randomCircleInArea(canvas, true, true, "#999", 2);
 physikz.addRandomVelocity(circle, canvas, 5, 5);
@@ -35,17 +36,17 @@ circles.push(circle);
 
 
         // TODO 3 : Call the drawCircle() function
-drawCircle(1);
-drawCircle(2);
-drawCircle(3);
-drawCircle(4);
-drawCircle(5);
+drawCircle();
+drawCircle();
+drawCircle();
+drawCircle();
+drawCircle();
         // TODO 4:
+        physikz.updateposition(circles[0]);
         physikz.updateposition[1];
         physikz.updateposition[2];
         physikz.updateposition[3];
         physikz.updateposition[4];
-        physikz.updateposition[(5)];
 
         // TODO 7 : Use a loop to create multiple circles
 for()
