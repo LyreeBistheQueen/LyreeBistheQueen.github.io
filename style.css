@@ -55,7 +55,7 @@ line-height: 0.9;
 font-weight: 900;
 letter-spacing: -0.04em;
 text-transform: uppercase;
-color: #fde004;}
+color: #f7f6f0;}
 #interests {
 margin-top: 32px;
 width: 100%;
@@ -66,7 +66,7 @@ font-size: 0.75rem;
 font-weight: 700;
 text-transform: uppercase;
 letter-spacing: 0.2em;
-color: #facd08;
+color: #ecebe6;
 }
 #interests ul {
 list-style: none;
@@ -77,7 +77,7 @@ flex-wrap: wrap;
 gap: 8px;
 }
 #interests li {
-color: #ffc400;
+color: #f5f4f1;
 font-size: 1rem;
 font-weight: 600;
 padding: 10px 20px;
